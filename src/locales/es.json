@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "myBookings": "Mis Reservas",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "logout": "Cerrar sesión",
+    "admin": "Admin",
+    "greeting": "Hola, {{name}}"
+  },
+  "admin": {
+    "dashboard": "Panel de Administrador",
+    "pendingReservations": "Reservas Pendientes",
+    "createPlace": "Crear Lugar",
+    "manageSlots": "Administrar Horarios",
+    "manage": "Administrar y aprobar"
+  },
+  "adminActions": {
+    "loadingPending": "Cargando reservas pendientes…",
+    "approve": "Aprobar",
+    "approving": "Aprobando…",
+    "rejectComingSoon": "Rechazar (próximamente)",
+    "slotDate": "Fecha del horario",
+    "time": "Hora",
+    "quantity": "Cantidad",
+    "user": "Usuario",
+    "unknown": "Desconocido"
+  },
+  "place": {
+    "availableSlots": "Horarios Disponibles",
+    "noSlots": "No hay horarios para la fecha seleccionada."
+  },
+  "booking": {
+    "confirmBooking": "Confirmar reserva",
+    "reservedPending": "Reserva creada y pendiente de aprobación del administrador"
+  }
+  ,
+  "app": {
+    "title": "Tour Booking"
+  },
+  "checkout": {
+    "title": "Pagar",
+    "slotDetails": "Detalles del horario",
+    "date": "Fecha",
+    "time": "Hora",
+    "price": "Precio",
+    "reservationDetails": "Detalles de la reserva"
+  }
+    ,
+    "slot": {
+      "soldOut": "Agotado",
+      "left": "Quedan {{count}}",
+      "book": "Reservar"
+    },
+    "myBookings": {
+      "loading": "Cargando tus reservas…",
+      "title": "Mis Reservas",
+      "empty": "Aún no tienes reservas."
+    }
+  
+}

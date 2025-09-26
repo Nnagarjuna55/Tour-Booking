@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Home",
+    "myBookings": "My Bookings",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "admin": "Admin",
+    "greeting": "Hi, {{name}}"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "pendingReservations": "Pending Reservations",
+    "createPlace": "Add Place",
+    "manageSlots": "Manage Slots",
+    "manage": "Manage & Approve"
+  },
+  "adminActions": {
+    "loadingPending": "Loading pending reservations…",
+    "approve": "Approve",
+    "approving": "Approving…",
+    "rejectComingSoon": "Reject (coming soon)",
+    "slotDate": "Slot Date",
+    "time": "Time",
+    "quantity": "Quantity",
+    "user": "User",
+    "unknown": "Unknown"
+  },
+  "place": {
+    "availableSlots": "Available Slots",
+    "noSlots": "No slots for the selected date."
+  },
+  "booking": {
+    "confirmBooking": "Confirm booking",
+    "reservedPending": "Reservation created and is pending admin approval"
+  },
+  "app": {
+    "title": "Tour Booking"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "slotDetails": "Slot Details",
+    "date": "Date",
+    "time": "Time",
+    "price": "Price",
+    "reservationDetails": "Reservation Details"
+  }
+  ,
+  "slot": {
+    "soldOut": "Sold out",
+    "left": "{{count}} left",
+    "book": "Book"
+  },
+  "myBookings": {
+    "loading": "Loading your bookings…",
+    "title": "My Bookings",
+    "empty": "You don’t have any reservations yet."
+  }
+}
